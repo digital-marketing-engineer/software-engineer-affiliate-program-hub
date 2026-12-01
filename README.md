@@ -288,6 +288,8 @@ Let me know if there is any AI Tools for software engineer that can be added to 
 
 1. **[Hootsuite](https://www.hootsuite.com/)**: Hootsuite is a social media management platform that allows users to manage and schedule their social media content across various networks. Hootsuite has an affiliate program called the Hootsuite Affiliate Program. Affiliates can earn commissions by referring customers to sign up for Hootsuite's paid plans. The program provides affiliates with tracking links, banners, and commission tracking. Check this https://www.hootsuite.com/partners for further information on how to join Hootsuite affiliate program.
 
+1. **[Marquorum](https://marquorum.com/)**: Marquorum is an affiliate network for creators to promote Agentic Services for recurring business work. Its first offer, Revenue Scout, helps businesses find and act on buying conversations. See the [commission and payout terms](https://marquorum.com/commissions-and-payouts) or [apply to become a partner](https://marquorum.com/application).
+
 
 ## :mask:VPN Affiliate Program
 1. **[TunnelBear](https://www.tunnelbear.com/)**: TunnelBear is a VPN (Virtual Private Network) service that provides secure and private internet browsing. While specific details about an affiliate program for TunnelBear are not readily available, they offer a referral program called "Grrr! Affiliates." Users can refer others to sign up for TunnelBear and earn free data as a reward for successful referrals. Check this https://www.tunnelbear.com/affiliate/ for further information on how to join TunnelBear affiliate program.
