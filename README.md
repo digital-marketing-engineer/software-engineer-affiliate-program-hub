@@ -366,6 +366,8 @@ Let me know if there is any AI Tools for software engineer that can be added to 
 
 2. **[BCMS](https://www.thebcms.com/)**: BCMS is a Headless CMS for developers and their clients. It provides flexible content modeling for creative projects in Next.js, Gatsby.js, and Nuxt.js, Svelte, Astro. They offer a referral program. Check https://thebcms.com/affiliate for more info.
 
+3. **[IMBA Wallet CPA](https://cpa.imbawallet.com/)**: Multi-chain crypto wallet, virtual Visa/Mastercard cards, global eSIMs, gift cards, and Ed25519 Agent API / MCP platform. Affiliates earn 40% lifetime revenue share with 30-day attribution and fast USDT TRC-20 payouts (50 USDT minimum, typically processed within 1 hour / up to 24h). Check https://cpa.imbawallet.com/ for program details and calculator.
+
 ## :exclamation:Great Tools That Should Have Affiliate Program
 
 1. **[GitHub Copilot](https://github.com/features/copilot)**: GitHub Copilot is an AI-powered code completion tool developed by GitHub. While specific details about an affiliate program for GitHub Copilot are not readily available, they may offer referral or partnership programs in the future. It's recommended to check GitHub's official website or developer resources for any updates on affiliate programs.
