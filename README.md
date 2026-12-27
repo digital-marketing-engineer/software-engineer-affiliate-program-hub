@@ -366,6 +366,8 @@ Let me know if there is any AI Tools for software engineer that can be added to 
 
 2. **[BCMS](https://www.thebcms.com/)**: BCMS is a Headless CMS for developers and their clients. It provides flexible content modeling for creative projects in Next.js, Gatsby.js, and Nuxt.js, Svelte, Astro. They offer a referral program. Check https://thebcms.com/affiliate for more info.
 
+3. **[Bitpont](https://www.bitpont.com/)** offers a [referral program](https://www.bitpont.com/referrals/) for its crypto tools. Developers can use the [referral API](https://www.bitpont.com/help/ai-agents/referral-receipts-and-payouts/) to track fee receipts and request payouts. Sign in with a Solana wallet to create an invitation. Once a wallet accepts it, the referrer earns 20% of qualifying fees Bitpont receives from that wallet. Product restrictions apply and payouts are reviewed manually.
+
 ## :exclamation:Great Tools That Should Have Affiliate Program
 
 1. **[GitHub Copilot](https://github.com/features/copilot)**: GitHub Copilot is an AI-powered code completion tool developed by GitHub. While specific details about an affiliate program for GitHub Copilot are not readily available, they may offer referral or partnership programs in the future. It's recommended to check GitHub's official website or developer resources for any updates on affiliate programs.
